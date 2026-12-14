@@ -10,5 +10,4 @@ spec:
       targetPort: 8112
       protocol: TCP
       name: http
-      appProtocol: kubernetes.io/h2c
   selector: {{- include "lucle.selectorLabels" . | nindent 4 }}
